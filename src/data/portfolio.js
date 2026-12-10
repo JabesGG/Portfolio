@@ -83,7 +83,7 @@ export const skills = [
   { group: "Finance & Analysis", items: ["Financial analysis", "Economics", "Market analysis"] },
   { group: "Data & BI", items: ["Power BI", "Data visualisation", "Data modelling", "SQL"] },
   { group: "Web & Languages", items: ["C#", "ASP.NET Core", "Python", "JavaScript", "HTML", "CSS"] },
-  { group: "Backend", items: ["Entity Framework Core", "LINQ", "REST APIs"] },
+  { group: "Backend & Deploy", items: ["Entity Framework Core", "LINQ", "REST APIs", "Heroku"] },
   { group: "Spoken", items: ["English (native)", "Chinese (proficient)"] },
 ];
 
