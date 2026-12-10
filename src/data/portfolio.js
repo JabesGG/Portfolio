@@ -80,9 +80,8 @@ export const education = [
 ];
 
 export const skills = [
-  { group: "Data & Analysis", items: ["Power BI", "Data modelling", "SQL", "Technical writing"] },
+  { group: "Data & Analysis", items: ["Power BI", "Data modelling", "SQL"] },
   { group: "Languages", items: ["Python", "JavaScript", "HTML", "CSS"] },
-  { group: "Platforms & Tools", items: ["AWS", "Azure", "Linux", "Git"] },
   { group: "Spoken", items: ["English (native)", "Chinese (proficient)"] },
 ];
 
