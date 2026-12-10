@@ -56,6 +56,11 @@ export const education = [
     role: "Diploma in Business & Financial Technology",
     org: "Nanyang Polytechnic",
     place: "Singapore",
+    award: {
+      label: "Director's List",
+      detail: "Academic Year 2026/27, Semester 1 — for outstanding academic performance.",
+      image: "/directors-list.png",
+    },
     points: [
       "Full-stack development in Python and JavaScript through IT1x25 Web Development.",
       "Networking fundamentals, cloud platforms (AWS, Azure), alert triage and incident response.",

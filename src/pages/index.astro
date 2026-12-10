@@ -222,6 +222,32 @@ const orderedProjects = workOrder
                   <span class="entry-period">{e.period}</span>
                 </div>
                 <p class="entry-org">{e.org} · {e.place}</p>
+                {
+                  e.award && (
+                    <div class="award">
+                      <a
+                        class="award-thumb"
+                        href={e.award.image}
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        <img src={e.award.image} alt={`${e.award.label} certificate`} loading="lazy" />
+                      </a>
+                      <div class="award-text">
+                        <span class="award-badge">★ {e.award.label}</span>
+                        <p class="award-detail">{e.award.detail}</p>
+                        <a
+                          class="award-link"
+                          href={e.award.image}
+                          rel="noopener noreferrer"
+                          target="_blank"
+                        >
+                          View certificate &nearr;
+                        </a>
+                      </div>
+                    </div>
+                  )
+                }
               </article>
             ))
           }
