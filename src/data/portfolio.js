@@ -81,9 +81,9 @@ export const education = [
 
 export const skills = [
   { group: "Finance & Analysis", items: ["Financial analysis", "Economics", "Market analysis"] },
-  { group: "Data & BI", items: ["Power BI", "Data visualisation", "Data modelling", "SQL"] },
+  { group: "Data & BI", items: ["Power BI", "Data visualisation", "Data modelling", "SQL", "SQLite"] },
   { group: "Web & Languages", items: ["C#", "ASP.NET Core", "Python", "JavaScript", "HTML", "CSS"] },
-  { group: "Backend & Deploy", items: ["Entity Framework Core", "LINQ", "REST APIs", "Heroku"] },
+  { group: "Backend & Deploy", items: ["Entity Framework Core", "LINQ", "REST APIs", "Heroku", "Netlify"] },
   { group: "Spoken", items: ["English (native)", "Chinese (proficient)"] },
 ];
 
